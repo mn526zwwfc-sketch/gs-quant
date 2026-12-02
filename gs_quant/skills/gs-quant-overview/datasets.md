@@ -26,11 +26,11 @@ ds = Dataset(Dataset.TR.TREOD)
 > **Equities and listed instruments:** For equities and most listed instruments
 > (equity indices, ETFs, futures, etc.) the correct dataset is almost always `TREOD`
 > (Thomson Reuters End-of-Day). Use `bbid` as the symbol dimension.
->
-> ```python
-> ds = Dataset('TREOD')
-> df = ds.get_data(dt.date(2025, 1, 2), dt.date(2026, 3, 19), bbid=['GS UN', 'AAPL UW'])
-> ```
+
+```python
+ds = Dataset('TREOD')
+df = ds.get_data(dt.date(2025, 1, 2), dt.date(2026, 3, 19), bbid=['GS UN', 'AAPL UW'])
+```
 
 ## `get_data` — Fetch a DataFrame
 
