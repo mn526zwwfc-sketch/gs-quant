@@ -18,6 +18,15 @@ python -c "import gs_quant.research" 2>/dev/null || \
   pip install "git+https://github.com/mn526zwwfc-sketch/gs-quant@claude/financial-data-management-dqpqs6"
 ```
 
+> **Ojo:** esta instalación reemplaza el `gs-quant` de PyPI por el fork, que se reporta como versión
+> `0+untagged`. Si el entorno ya tiene `gs-quant` oficial para otro uso (o algo que exija `gs-quant>=2`),
+> instala en un entorno aparte:
+>
+> ```bash
+> python -m venv .venv-research && . .venv-research/bin/activate
+> pip install "git+https://github.com/mn526zwwfc-sketch/gs-quant@claude/financial-data-management-dqpqs6"
+> ```
+
 ## 1. Flujo recomendado
 
 ```python
